@@ -2,6 +2,16 @@
 
 All notable changes to `@suprsend/react` will be documented in this file.
 
+## [1.7.0] - 2026-12-04
+
+### Added
+
+- `useSuprSendClient().user.setLocation({ lat, lng, accuracy_m, recorded_at?, permission? })` sends the user's location for the active tenant (the `tenantId` passed to `SuprSendProvider`, or the `default` tenant if none is set). `recorded_at` defaults to the current time, and `permission` can be `always`, `while_using`, `denied`, `restricted`, `prompt` or `unknown`. The `LocationPayload` and `LocationPermission` types are exported from `@suprsend/react`. [Read more](docs/events-and-user-methods.md#set-user-location).
+
+### Changed
+
+- Upgraded `@suprsend/react-core` dependency to `^2.6.0`, which in turn upgrades `@suprsend/web-sdk` to `^5.6.0`. See the [react-core 2.6.0 changelog](https://github.com/suprsend/suprsend-react-core/blob/main/CHANGELOG.md#260) and [web-sdk 5.6.0 changelog](https://github.com/suprsend/suprsend-web-sdk/blob/main/CHANGELOG.md#560) for details.
+
 ## [1.6.0] - 2026-11-16
 
 ### Added
