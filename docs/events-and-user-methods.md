@@ -35,7 +35,7 @@ function LocationTracker() {
         lng: position.coords.longitude,
         accuracy_m: position.coords.accuracy,
         recorded_at: new Date(position.timestamp).toISOString(),
-        permission: 'while_using',
+        permission: 'granted',
       });
 
       if (response.status === 'error') {
@@ -48,13 +48,13 @@ function LocationTracker() {
 }
 ```
 
-| Properties   | Description                                                                                                                                                                            |
-| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| lat\*        | Latitude, between -90 and 90.                                                                                                                                                          |
-| lng\*        | Longitude, between -180 and 180.                                                                                                                                                       |
-| accuracy_m\* | Accuracy radius in meters, must be 0 or more. Locations with accuracy worse than 500 meters are accepted but dropped by SuprSend as low accuracy.                                      |
-| recorded_at  | Time the location was captured, as an ISO 8601 date string. Defaults to the current time.                                                                                              |
-| permission   | Location permission state: `always`, `while_using`, `denied`, `restricted`, `prompt` or `unknown`. Browsers report only granted, denied or prompt, so pass `while_using` when granted. |
+| Properties   | Description                                                                                                                                       |
+| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------ |
+| lat\*        | Latitude, between -90 and 90.                                                                                                                     |
+| lng\*        | Longitude, between -180 and 180.                                                                                                                  |
+| accuracy_m\* | Accuracy radius in meters, must be 0 or more. Locations with accuracy worse than 500 meters are accepted but dropped by SuprSend as low accuracy. |
+| recorded_at  | Time the location was captured, as an ISO 8601 date string. Defaults to the current time.                                                         |
+| permission   | Location permission state: `granted`, `denied` or `prompt`.                                                                                       |
 
 The `LocationPayload` and `LocationPermission` types are exported from `@suprsend/react`.
 

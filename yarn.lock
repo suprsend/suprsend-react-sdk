@@ -773,17 +773,17 @@
   resolved "https://registry.yarnpkg.com/@socket.io/component-emitter/-/component-emitter-3.1.2.tgz#821f8442f4175d8f0467b9daf26e3a18e2d02af2"
   integrity sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA==
 
-"@suprsend/react-core@^2.5.0":
-  version "2.5.0"
-  resolved "https://registry.yarnpkg.com/@suprsend/react-core/-/react-core-2.5.0.tgz#829cd27c3385aa0b348e1d2404d39be00573c574"
-  integrity sha512-NCPmMvhBR3xltaxxq90YnfCgTxqU5yEBgpTHs7OjwN7bOWKaksKPYxlMXqXHY3hGL6o9S9huQRH5NBqobWy3eA==
+"@suprsend/react-core@^2.6.1":
+  version "2.6.1"
+  resolved "https://registry.yarnpkg.com/@suprsend/react-core/-/react-core-2.6.1.tgz#7c6d09bdedda19577b59ad13aef08ebf62900d5d"
+  integrity sha512-gzrMBXazqUW25SECxZ0xv1GmTLAxtRVZhHYe7OEeyIHysUQ0Ik1D3fshYBEjrLQsFIv9//34MwB1bCEU90fXfw==
   dependencies:
-    "@suprsend/web-sdk" "^5.5.0"
+    "@suprsend/web-sdk" "^5.6.1"
 
-"@suprsend/web-sdk@^5.5.0":
-  version "5.5.0"
-  resolved "https://registry.yarnpkg.com/@suprsend/web-sdk/-/web-sdk-5.5.0.tgz#7d1fc81acb9f4834301eb444f3f4e47250c0efa8"
-  integrity sha512-ubAH00ND6CKW20POOWO1rf6do1jwCaz7bisAo8B9jADQ2y1WQ6V1NILQH4PBTqyVstCfPTNVMuHT+CnLx97mvQ==
+"@suprsend/web-sdk@^5.6.1":
+  version "5.6.1"
+  resolved "https://registry.yarnpkg.com/@suprsend/web-sdk/-/web-sdk-5.6.1.tgz#c8b272df9a91a54a0dd9873bb3b0f023d57100d6"
+  integrity sha512-wOUW8e7/FI5KMFma3z2/gyEPZprKWNXBspHw7N41jcMlbLO6tgHNQPN8uAOG/CSokFRfeSte8O7vu5FNnL5Y7g==
   dependencies:
     jwt-decode "3.1.2"
     mitt "^3.0.1"
